@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — NOVAÉ</title>
+  <meta name="description" content="NOVAÉ checkout — demo UI only, no payment is processed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171310'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='18' fill='%23cfb493' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="index.html" class="logo">NOVAÉ</a>
+
+      <div class="header-actions">
+        <a href="shop.html" class="search-link" aria-label="Search products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span>Search</span>
+        </a>
+        <a href="shop.html?wishlist=1" class="wishlist-link" aria-label="View wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5c-5.2-3.4-8.5-6.8-8.5-10.4 0-2.7 2.1-4.6 4.4-4.6 1.7 0 3.2.9 4.1 2.4.9-1.5 2.4-2.4 4.1-2.4 2.3 0 4.4 1.9 4.4 4.6 0 3.6-3.3 7-8.5 10.4z"/></svg>
+          <span data-wish-count>(0)</span>
+        </a>
+        <a href="cart.html" aria-label="View cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+          <span data-cart-count>(0)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="active">Cart</a>
+    </nav>
+    <p class="mobile-menu-foot">NOVAÉ — Autumn / Winter 2026</p>
+  </div>
+
+  <main>
+    <div class="page-head wrap">
+      <span class="eyebrow">Almost There</span>
+      <h1 class="display">Checkout</h1>
+    </div>
+
+    <div class="wrap section" style="padding-top:2.5rem">
+
+      <!-- ===== Checkout form + summary ===== -->
+      <div class="cart-layout" id="checkout-main">
+        <form id="checkout-form" novalidate>
+          <h2 class="form-section-title">Contact</h2>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="co-email">Email</label>
+              <input type="email" id="co-email" name="email" placeholder="you@example.com" required>
+              <span class="field-error">Please enter a valid email address.</span>
+            </div>
+            <div class="form-field">
+              <label for="co-phone">Phone (optional)</label>
+              <input type="tel" id="co-phone" name="phone" placeholder="+1 555 000 0000">
+            </div>
+          </div>
+
+          <h2 class="form-section-title">Shipping Address</h2>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="co-first">First name</label>
+              <input type="text" id="co-first" name="first-name" placeholder="Camille" required>
+              <span class="field-error">First name is required.</span>
+            </div>
+            <div class="form-field">
+              <label for="co-last">Last name</label>
+              <input type="text" id="co-last" name="last-name" placeholder="Moreau" required>
+              <span class="field-error">Last name is required.</span>
+            </div>
+            <div class="form-field full">
+              <label for="co-address">Street address</label>
+              <input type="text" id="co-address" name="address" placeholder="12 Rue de Sévigné" required>
+              <span class="field-error">Street address is required.</span>
+            </div>
+            <div class="form-field">
+              <label for="co-city">City</label>
+              <input type="text" id="co-city" name="city" placeholder="Paris" required>
+              <span class="field-error">City is required.</span>
+            </div>
+            <div class="form-field">
+              <label for="co-zip">Postal code</label>
+              <input type="text" id="co-zip" name="zip" placeholder="75004" data-min="4" required>
+              <span class="field-error">Enter a valid postal code.</span>
+            </div>
+            <div class="form-field full">
+              <label for="co-country">Country</label>
+              <select id="co-country" name="country" required>
+                <option value="">Select a country…</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>France</option>
+                <option>Germany</option>
+                <option>Canada</option>
+                <option>Australia</option>
+                <option>Japan</option>
+              </select>
+              <span class="field-error">Please select a country.</span>
+            </div>
+          </div>
+
+          <h2 class="form-section-title">Payment <span style="font-family:var(--sans);font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft)">— demo only, no charge</span></h2>
+          <div class="form-grid">
+            <div class="form-field full">
+              <label for="co-card">Card number</label>
+              <input type="text" id="co-card" name="card" inputmode="numeric" placeholder="4242 4242 4242 4242" data-min="12" required>
+              <span class="field-error">Enter a valid card number.</span>
+            </div>
+            <div class="form-field">
+              <label for="co-exp">Expiry</label>
+              <input type="text" id="co-exp" name="expiry" placeholder="MM / YY" data-min="4" required>
+              <span class="field-error">Enter the expiry date.</span>
+            </div>
+            <div class="form-field">
+              <label for="co-cvc">CVC</label>
+              <input type="text" id="co-cvc" name="cvc" inputmode="numeric" placeholder="123" data-min="3" required>
+              <span class="field-error">Enter the CVC.</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn" style="width:100%;margin-top:2rem">Place Order</button>
+        </form>
+
+        <aside class="summary-card" id="checkout-summary" aria-label="Order summary">
+          <h2>Your Order</h2>
+          <div id="checkout-lines"></div>
+          <div class="summary-row" style="margin-top:0.8rem"><span>Subtotal</span><span data-subtotal>$0.00</span></div>
+          <div class="summary-row"><span>Shipping</span><span data-shipping>Free</span></div>
+          <div class="summary-row total"><span>Total</span><span data-total>$0.00</span></div>
+          <p class="summary-note">This is a demo checkout — no payment is processed.</p>
+        </aside>
+      </div>
+
+      <!-- ===== Order confirmation (shown after submit) ===== -->
+      <div class="order-confirm" id="order-confirm" style="display:none">
+        <div class="confirm-mark">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5"/></svg>
+        </div>
+        <span class="eyebrow">Thank You</span>
+        <h2 class="h-xl" style="margin-top:0.8rem">Your order is confirmed</h2>
+        <p class="order-no" id="order-number">Order NOV-000000</p>
+        <p class="lead" style="margin:0 auto 2rem;text-align:center">
+          A confirmation has been sent to your email. Your pieces will be prepared
+          in our atelier and shipped within 24 hours.
+        </p>
+        <a href="shop.html" class="btn">Continue Shopping</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div>
+        <p class="footer-logo">NOVAÉ</p>
+        <p class="footer-blurb">Modern wardrobe essentials in natural fibres. Designed in our atelier, made in small batches.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul class="footer-links">
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html?category=Outerwear">Outerwear</a></li>
+          <li><a href="shop.html?category=Dresses">Dresses</a></li>
+          <li><a href="shop.html?category=Accessories">Accessories</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="shop.html?wishlist=1">Wishlist</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The NOVAÉ Letter</h4>
+        <p class="footer-blurb" style="margin-top:0">One letter each Sunday. Fabric notes, styling ideas, early access.</p>
+        <form class="newsletter-form" novalidate>
+          <input type="email" placeholder="Your email address" aria-label="Email address" required>
+          <button type="submit">Join</button>
+        </form>
+        <p class="newsletter-msg"></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 NOVAÉ — A fictional demo brand</span>
+      <span>Portfolio project · All imagery AI-generated</span>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

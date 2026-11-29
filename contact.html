@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — NOVAÉ</title>
+  <meta name="description" content="Get in touch with the NOVAÉ team — sizing advice, orders, press.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171310'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='18' fill='%23cfb493' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="index.html" class="logo">NOVAÉ</a>
+
+      <div class="header-actions">
+        <a href="shop.html" class="search-link" aria-label="Search products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span>Search</span>
+        </a>
+        <a href="shop.html?wishlist=1" class="wishlist-link" aria-label="View wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5c-5.2-3.4-8.5-6.8-8.5-10.4 0-2.7 2.1-4.6 4.4-4.6 1.7 0 3.2.9 4.1 2.4.9-1.5 2.4-2.4 4.1-2.4 2.3 0 4.4 1.9 4.4 4.6 0 3.6-3.3 7-8.5 10.4z"/></svg>
+          <span data-wish-count>(0)</span>
+        </a>
+        <a href="cart.html" aria-label="View cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+          <span data-cart-count>(0)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+    <p class="mobile-menu-foot">NOVAÉ — Autumn / Winter 2026</p>
+  </div>
+
+  <main>
+    <div class="page-head wrap">
+      <span class="eyebrow">We Reply Within 2 Working Days</span>
+      <h1 class="display">Say hello.</h1>
+    </div>
+
+    <section class="section wrap" style="padding-top:2.5rem">
+      <div class="contact-layout">
+
+        <!-- Contact details -->
+        <aside class="contact-aside reveal">
+          <div class="contact-block">
+            <h3>Client Care</h3>
+            <p>hello@novae-studio.example<br>Mon – Fri, 9:00 – 18:00 CET</p>
+          </div>
+          <div class="contact-block">
+            <h3>The Atelier</h3>
+            <p>14 Rue des Archives<br>75004 Paris, France<br><em>(Fictional address — demo only)</em></p>
+          </div>
+          <div class="contact-block">
+            <h3>Press &amp; Wholesale</h3>
+            <p>press@novae-studio.example</p>
+          </div>
+          <div class="contact-block">
+            <h3>Sizing Advice</h3>
+            <p>Between sizes? Send us your measurements and the piece you're considering — we'll recommend the right fit.</p>
+          </div>
+        </aside>
+
+        <!-- Contact form -->
+        <div class="reveal">
+          <form id="contact-form" class="form-grid" novalidate>
+            <div class="form-field">
+              <label for="ct-name">Name</label>
+              <input type="text" id="ct-name" name="name" placeholder="Your full name" required>
+              <span class="field-error">Please tell us your name.</span>
+            </div>
+            <div class="form-field">
+              <label for="ct-email">Email</label>
+              <input type="email" id="ct-email" name="email" placeholder="you@example.com" required>
+              <span class="field-error">Please enter a valid email address.</span>
+            </div>
+            <div class="form-field full">
+              <label for="ct-subject">Subject</label>
+              <select id="ct-subject" name="subject" required>
+                <option value="">Choose a topic…</option>
+                <option>Order enquiry</option>
+                <option>Sizing advice</option>
+                <option>Returns &amp; exchanges</option>
+                <option>Press &amp; wholesale</option>
+                <option>Something else</option>
+              </select>
+              <span class="field-error">Please choose a topic.</span>
+            </div>
+            <div class="form-field full">
+              <label for="ct-message">Message</label>
+              <textarea id="ct-message" name="message" placeholder="How can we help?" required></textarea>
+              <span class="field-error">Please write a short message.</span>
+            </div>
+            <div class="form-field full">
+              <button type="submit" class="btn">Send Message</button>
+              <p class="form-success" id="contact-success">Thank you — your message is on its way. We usually reply within two working days.</p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div>
+        <p class="footer-logo">NOVAÉ</p>
+        <p class="footer-blurb">Modern wardrobe essentials in natural fibres. Designed in our atelier, made in small batches.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul class="footer-links">
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html?category=Outerwear">Outerwear</a></li>
+          <li><a href="shop.html?category=Dresses">Dresses</a></li>
+          <li><a href="shop.html?category=Accessories">Accessories</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="shop.html?wishlist=1">Wishlist</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The NOVAÉ Letter</h4>
+        <p class="footer-blurb" style="margin-top:0">One letter each Sunday. Fabric notes, styling ideas, early access.</p>
+        <form class="newsletter-form" novalidate>
+          <input type="email" placeholder="Your email address" aria-label="Email address" required>
+          <button type="submit">Join</button>
+        </form>
+        <p class="newsletter-msg"></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 NOVAÉ — A fictional demo brand</span>
+      <span>Portfolio project · All imagery AI-generated</span>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

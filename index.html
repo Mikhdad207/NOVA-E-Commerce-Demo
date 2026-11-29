@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVAÉ — Modern Wardrobe Essentials</title>
+  <meta name="description" content="NOVAÉ is a fictional modern fashion brand. Editorial essentials in natural fibres — designed to be worn for years, not seasons.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171310'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='18' fill='%23cfb493' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="index.html" class="logo">NOVAÉ</a>
+
+      <div class="header-actions">
+        <a href="shop.html" class="search-link" aria-label="Search products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span>Search</span>
+        </a>
+        <a href="shop.html?wishlist=1" class="wishlist-link" aria-label="View wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5c-5.2-3.4-8.5-6.8-8.5-10.4 0-2.7 2.1-4.6 4.4-4.6 1.7 0 3.2.9 4.1 2.4.9-1.5 2.4-2.4 4.1-2.4 2.3 0 4.4 1.9 4.4 4.6 0 3.6-3.3 7-8.5 10.4z"/></svg>
+          <span data-wish-count>(0)</span>
+        </a>
+        <a href="cart.html" aria-label="View cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+          <span data-cart-count>(0)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Mobile menu ===== -->
+  <div class="mobile-menu">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+    <p class="mobile-menu-foot">NOVAÉ — Autumn / Winter 2026</p>
+  </div>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/images/hero.jpg" alt="Two models wearing NOVAÉ tailored autumn coats in a warm studio">
+      </div>
+      <div class="hero-content wrap">
+        <span class="eyebrow">Autumn / Winter 2026 — The Quiet Edit</span>
+        <h1 class="hero-title">Dress with<br><em>intention.</em></h1>
+        <div class="hero-foot">
+          <a href="shop.html" class="btn btn--light">Shop the Collection</a>
+          <a href="about.html" class="link-arrow" style="color:var(--white);border-color:var(--white)">
+            Our Story
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 11L11 1M11 1H3M11 1v8"/></svg>
+          </a>
+          <p>Twelve essentials in natural fibres, cut to be worn for years — not seasons.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Marquee strip ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Natural Fibres</span><span>—</span><span>Made in Small Batches</span><span>—</span>
+        <span>Free Shipping over $250</span><span>—</span><span>30-Day Returns</span><span>—</span>
+        <span>Natural Fibres</span><span>—</span><span>Made in Small Batches</span><span>—</span>
+        <span>Free Shipping over $250</span><span>—</span><span>30-Day Returns</span><span>—</span>
+      </div>
+    </div>
+
+    <!-- ===== Lookbook ===== -->
+    <section class="section wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">The Edit — 01</span>
+          <h2 class="h-xl">A study in<br>neutrals</h2>
+        </div>
+        <span class="index">Looks 01 — 04</span>
+      </div>
+      <div class="lookbook" id="lookbook"></div>
+    </section>
+
+    <!-- ===== Featured products ===== -->
+    <section class="section wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">The Edit — 02</span>
+          <h2 class="h-xl">Featured pieces</h2>
+        </div>
+        <a href="shop.html" class="link-arrow">
+          View All
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 11L11 1M11 1H3M11 1v8"/></svg>
+        </a>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </section>
+
+    <!-- ===== Category tiles ===== -->
+    <section class="section wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">The Edit — 03</span>
+          <h2 class="h-xl">Shop by category</h2>
+        </div>
+      </div>
+      <div class="cat-tiles" id="cat-tiles"></div>
+    </section>
+
+    <!-- ===== Brand statement ===== -->
+    <section class="section wrap">
+      <div class="split-feature">
+        <div class="split-media reveal">
+          <img src="assets/images/about.jpg" alt="A tailor pinning wool fabric on a dress form in the NOVAÉ atelier" loading="lazy">
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">The Atelier</span>
+          <h2 class="h-xl" style="margin:0.8rem 0 1.4rem">Fewer, better<br>things.</h2>
+          <p class="lead" style="margin-bottom:1.2rem">
+            NOVAÉ began with a simple frustration: wardrobes full of clothes and nothing to wear.
+            We make twelve pieces per season — no more — each one prototyped, worn and refined
+            in our atelier before it earns a place in the collection.
+          </p>
+          <a href="about.html" class="btn btn--ghost">Read Our Story</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div>
+        <p class="footer-logo">NOVAÉ</p>
+        <p class="footer-blurb">Modern wardrobe essentials in natural fibres. Designed in our atelier, made in small batches.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul class="footer-links">
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html?category=Outerwear">Outerwear</a></li>
+          <li><a href="shop.html?category=Dresses">Dresses</a></li>
+          <li><a href="shop.html?category=Accessories">Accessories</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="shop.html?wishlist=1">Wishlist</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The NOVAÉ Letter</h4>
+        <p class="footer-blurb" style="margin-top:0">One letter each Sunday. Fabric notes, styling ideas, early access.</p>
+        <form class="newsletter-form" novalidate>
+          <input type="email" placeholder="Your email address" aria-label="Email address" required>
+          <button type="submit">Join</button>
+        </form>
+        <p class="newsletter-msg"></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 NOVAÉ — A fictional demo brand</span>
+      <span>Portfolio project · All imagery AI-generated</span>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
